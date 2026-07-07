@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My awesome app</string>
+    <string name="title">Some title</string>
+    <string name="wordsPerMinuteShorthand">WPM</string>
+    <string name="playButtonDescriptor">Play</string>
+    <string name="pauseButtonDescriptor">Pause</string>
+    <string name="rewindButtonDescriptor">Rewind</string>
+    <string name="viewTextNavLabel">View Text</string>
+    <string name="editTextNavLabel">Edit Text</string>
+    <string name="textEditBoxLabel">Insert Text Here...</string>
+
+</resources>
